@@ -2,11 +2,7 @@
 
 ## Overview
 
-This project demonstrates a Genome-Wide Association Study (GWAS) workflow using chromosome 22 genotype data from the 1000 Genomes Project.
-
-The analysis uses PLINK 2.0 and Python to perform genotype data preparation, quality control, population structure analysis, phenotype simulation, and association testing.
-
-A simulated quantitative phenotype (blood pressure) is used to explore the GWAS workflow and understand the identification of statistically associated genetic variants.
+This project demonstrates a Genome-Wide Association Study (GWAS) workflow using chromosome 22 genotype data from the 1000 Genomes Project. The analysis uses PLINK 2.0 and Python to perform genotype data preparation, quality control, population structure analysis, phenotype simulation, and association testing. A simulated quantitative phenotype (blood pressure) is used to explore the GWAS workflow and understand the identification of statistically associated genetic variants.
 
 ## Dataset
 
@@ -19,7 +15,8 @@ A simulated quantitative phenotype (blood pressure) is used to explore the GWAS 
 - Initial variants: 494,328
   
 "https://42basepairs.com/download/s3/1000genomes/release/20110521/ALL.chr22.phase1_release_v3.20101123.snps_indels_svs.genotypes.vcf.gz"
-"https://42basepairs.com/download/s3/1000genomes/release/20110521/ALL.chr22.phase1_release_v3.20101123.snps_indels_svs.genotypes.vcf.gz.tbi"
+"https://42basepairs.com/download/s3/1000genomes/release/20110521/ALL.chr22.phase1_release_v3.20101123.snps_indels_svs.genotypes.vcf.gz.tbi" 
+
 "https://42basepairs.com/download/s3/1000genomes/release/20110521/phase1_integrated_calls.20101123.ALL.panel"
 
 ## Workflow
