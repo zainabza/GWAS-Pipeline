@@ -53,3 +53,7 @@ This project demonstrates a Genome-Wide Association Study (GWAS) workflow using 
 ## Conclusion
 
 This project provides practical experience in genotype data processing, quality control, population structure analysis, and statistical association testing. It demonstrates the application of PLINK 2.0 and Python in a GWAS workflow.
+
+##  Collab Notebook
+https://colab.research.google.com/drive/1em-RwN_K_2eSqZQQ-kvaBwL-N2hh1vCG?usp=sharinghttps://colab.research.google.com/drive/1em-RwN_K_2eSqZQQ-kvaBwL-N2hh1vCG?usp=sharing
+
